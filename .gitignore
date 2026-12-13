@@ -1,0 +1,36 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime output
+runs/
+videos/
+wandb/
+
+# Training and visualization artifacts
+*.log
+*.jsonl
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.mp4
+*.avi
+*.mkv
+*.tfevents.*
+
+# Credentials and local environment files
+.env
+.env.*
+*.pem
+*.key
+auth.json
+
+# Temporary files and editor metadata
+*.tmp
+*.swp
+.DS_Store
